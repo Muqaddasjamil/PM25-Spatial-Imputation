@@ -1,6 +1,5 @@
 # Spatially Adjusted PM2.5 Imputation at the First Post-Outage Reading
-
-**Course:** STAT823 – Computational Statistics  
+ 
 **Dataset:** UCI Beijing Multi-Site Air Quality Dataset
 
 ## Project overview
@@ -67,8 +66,9 @@ These findings are exploratory. The report notes that the evaluation windows had
 
 ## Files in this repository
 
-- `PM25_Spatial_Imputation.ipynb` — Jupyter notebook containing the analysis.
+- `PM25_Spatial_Imputation.ipynb`— Jupyter notebook containing the analysis.
 - `Project_Report.pdf` — project report.
+- `README.md`
 
 ## Data source
 
